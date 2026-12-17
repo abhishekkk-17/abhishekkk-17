@@ -1,10 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:3a1f14,100:E8845C&height=240&section=header&text=Abhishek%20Prasad%20Hule&fontSize=52&fontColor=ECE8E0&fontAlignY=36&desc=Computer%20Science%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Cloud%20%26%20AI%20Learner&descSize=16&descAlignY=58&animation=twinkling" width="100%" />
-
 <div align="center">
+<img src="./banner.svg" width="100%" alt="Abhishek Prasad Hule" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1100&color=E8845C&center=true&vCenter=true&width=720&lines=Building+digital+experiences+through+code+and+creativity;Final-year+B.Tech+CSE+%40+MIT+World+Peace+University%2C+Pune;2+software+development+internships+%7C+2+NAIP+programs;React+%C2%B7+Node.js+%C2%B7+Django+%C2%B7+Java+%C2%B7+MongoDB+%C2%B7+PostgreSQL;Top+10+percentile+in+Brainathon" alt="Typing intro" />
-
-<br/><br/>
+<br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-E8845C?style=for-the-badge&logo=vercel&logoColor=black)](https://portfolio-two-sigma-ei29ye50y7.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-hule)
@@ -21,13 +18,14 @@ I'm **Abhishek**, a final-year **B.Tech Computer Science Engineering** student a
 
 My journey started at **JSPM Blossom Public School** (Class X, 2020–21). I then chose a **Diploma in Computer Science Engineering at MIT-WPU**, which gave me a practical grounding in programming, and I'm now in the 4th year of my B.Tech at the same university.
 
-I like practical problems. I learn best by building real things, and I keep strengthening my fundamentals in **DSA, OOP and DBMS**. I'm always looking for chances to grow through projects and teamwork.
+I like practical problems. My projects include an **Online Voting System** focused on security and transparency, and a **computer-assisted learning system** that supports children with disabilities. I keep strengthening my fundamentals in **DSA, OOP and DBMS**, and I completed Java and DSA certifications through Infosys Springboard. I learn best by building real things, and I'm always looking for chances to grow through projects and teamwork.
 
 **Quick facts**
 
 - 🎓 B.Tech CSE, 4th year · MIT World Peace University
 - 📍 Pune, Maharashtra, India
 - 💼 2 software development internships
+- 🌍 2 National Academic Immersion Programs (NAIP)
 - ☁️ 5 AWS learning badges · 🤖 AI/ML learner
 - 🏅 Top 10 percentile in Brainathon
 
@@ -106,10 +104,6 @@ AWS Cloud Practitioner Essentials · AWS AI Practitioner · AWS Generative AI De
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhishekkk-17&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8845C&icon_color=E8845C&text_color=ECE8E0" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekkk-17&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8845C&text_color=ECE8E0" />
 
-<img src="https://streak-stats.demolab.com?user=abhishekkk-17&hide_border=true&background=0D1117&ring=E8845C&fire=E8845C&currStreakLabel=E8845C&sideLabels=ECE8E0&currStreakNum=ECE8E0&sideNums=ECE8E0&dates=8B949E" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishekkk-17&bg_color=0D1117&color=E8845C&line=E8845C&point=ECE8E0&area=true&hide_border=true" width="95%" />
-
 </div>
 
 ---
@@ -120,5 +114,3 @@ AWS Cloud Practitioner Essentials · AWS AI Practitioner · AWS Generative AI De
 **[Visit my portfolio →](https://portfolio-two-sigma-ei29ye50y7.vercel.app)**
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8845C,50:3a1f14,100:050505&height=110&section=footer" width="100%" />
