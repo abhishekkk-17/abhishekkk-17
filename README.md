@@ -31,6 +31,43 @@ I like practical problems. My projects include an **Online Voting System** focus
 
 ---
 
+## ✦ Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Interview Avatar</b><br/>
+      Practise interviews out loud with an animated AI interviewer that scores every answer.<br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Gemini</code><br/><br/>
+      <a href="https://github.com/abhishekkk-17/interview-avatar">Source</a> · <a href="https://interview-avatar.vercel.app">Live demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Resume Analyzer</b><br/>
+      Upload a PDF or DOCX resume and get a score, missing keywords and specific edits.<br/><br/>
+      <code>React</code> <code>Node.js</code> <code>Gemini</code> <code>Tailwind</code><br/><br/>
+      <a href="https://github.com/abhishekkk-17/resume-analyzer">Source</a> · <a href="https://resume-analyzer-kappa-blush.vercel.app">Live demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Pulse Chat</b><br/>
+      Real-time chat app where messages arrive instantly for everyone in the room.<br/><br/>
+      <code>React</code> <code>Node.js</code> <code>WebSockets</code> <code>MongoDB</code><br/><br/>
+      <a href="https://github.com/abhishekkk-17/realtime-chat-app">Source</a> · <a href="https://realtime-chat-app-kohl-mu.vercel.app">Live demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Project Management System</b><br/>
+      Full-stack MERN app with a dashboard, CRUD modules, analytics graph and search.<br/><br/>
+      <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Mongoose</code><br/><br/>
+      <a href="https://github.com/abhishekkk-17/Project-Management-System">Source</a>
+    </td>
+  </tr>
+</table>
+
+**More projects:** 🏦 Fraud Detection System (SecureBank), a multithreaded Java backend that scores bank transactions · 🗳 Online Voting System, a secure platform for registering, voting and managing elections · 🧠 Computer-Assisted Cognitive Learning, an interactive system supporting children with disabilities.
+
+---
+
 ## ✦ Tech stack
 
 <div align="center">
@@ -47,6 +84,7 @@ I like practical problems. My projects include an **Online Voting System** focus
 | **Frontend** | React.js, HTML5, CSS3, Tailwind |
 | **Backend** | Node.js, Express.js, Django, REST APIs |
 | **Databases** | MongoDB, PostgreSQL, MySQL, DBMS |
+| **AI** | Google Gemini API, prompt design |
 | **Core concepts** | DSA, OOP |
 | **Tools** | Git, GitHub, VS Code, Postman |
 
@@ -76,15 +114,6 @@ I like practical problems. My projects include an **Online Voting System** focus
 
 ---
 
-## ✦ Featured projects
-
-- 🗂 **Project Management System**: full-stack MERN app with dashboard, CRUD, analytics graph and search.
-- 🏦 **Fraud Detection System (SecureBank)**: multithreaded Java backend that scores bank transactions for fraud and flags them in an admin dashboard.
-- 🗳 **Online Voting System**: secure web platform for registering, voting and managing elections.
-- 🧠 **Computer-Assisted Cognitive Learning**: interactive learning system supporting children with disabilities.
-
----
-
 ## ✦ Certifications
 
 AWS Cloud Practitioner Essentials · AWS AI Practitioner · AWS Generative AI Developer · AWS Machine Learning Engineer · AWS Cloud Ops Engineer · Java (Infosys Springboard) · DSA (Infosys Springboard) · Advanced Excel · Machine Learning · Theory of Computation
@@ -94,17 +123,6 @@ AWS Cloud Practitioner Essentials · AWS AI Practitioner · AWS Generative AI De
 ## ✦ Beyond code
 
 ⚽ Football · 🎤 Singing · 💃 Dancing · 🏋️ Gym and fitness · 🎧 Music · 🏍 Bike and lifestyle content
-
----
-
-## ✦ GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abhishekkk-17&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8845C&icon_color=E8845C&text_color=ECE8E0" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekkk-17&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8845C&text_color=ECE8E0" />
-
-</div>
 
 ---
 
