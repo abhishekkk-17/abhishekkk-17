@@ -23,7 +23,6 @@ I'm a final-year B.Tech Computer Science student at **MIT World Peace University
 I learn best by building, so I keep strengthening my fundamentals in **DSA, OOP and DBMS** and then put them to work in full-stack projects. I'm always looking for chances to grow through real projects, internships and teamwork.
 
 ```text
-role      →  Full-stack developer (MERN, Django) with a focus on AI features
 building  →  Production-style apps with live demos, tests and clean READMEs
 open to   →  Developer jobs and internships, 2027 batch
 based in  →  Pune, India
@@ -31,10 +30,10 @@ based in  →  Pune, India
 
 ## Experience
 
-| When | Role | What I did |
+| Company | Role | What I did |
 |---|---|---|
-| **TechPrimeLab** | Software Development Intern | Built a MERN **Project Management System** with a dashboard, analytics graph and search. |
-| **Salahkaar** | Software Development Intern | Built React front ends and Django back ends for client features. |
+| **Techprimelab Software Pvt. Ltd.**, Pune | Software Development Intern | Built a MERN **Project Management System** with a dashboard, analytics graph and search. |
+| **Salahkaar Consultants** | Software Development Intern | Built React front ends and Django back ends for client features. |
 
 ## Projects
 
