@@ -18,7 +18,9 @@
 
 ## Hi, I'm Abhishek 👋
 
-I'm a B.Tech Computer Science student at **MIT World Peace University, Pune** (class of 2027). I like practical problems: a voting system built around security and transparency, a learning tool that supports children with disabilities, and AI apps that give people useful answers in seconds.
+I'm a final-year B.Tech Computer Science student at **MIT World Peace University, Pune** (class of 2027). I enjoy turning real problems into clean, working software: apps that load fast, look sharp and are simple to use. Lately I'm focused on **AI-powered products**, where a good idea becomes something people can try in their browser in seconds.
+
+I learn best by building, so I keep strengthening my fundamentals in **DSA, OOP and DBMS** and then put them to work in full-stack projects. I'm always looking for chances to grow through real projects, internships and teamwork.
 
 ```text
 role      →  Full-stack developer (MERN, Django) with a focus on AI features
