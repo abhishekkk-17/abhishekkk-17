@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./banner.svg" width="100%" alt="Abhishek Prasad Hule" />
+<img src="/banner%20(1).svg" width="100%" alt="Abhishek Prasad Hule" />
 
 <br/>
 
